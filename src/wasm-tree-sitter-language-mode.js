@@ -5552,7 +5552,7 @@ class IndentResolver {
 
     scopeResolver.reset();
 
-    let finalIndent = seenDedent ? Math.max(0, originalRowIndent - 1) : currentRowIndent;
+    let finalIndent = seenDedent ? Math.max(0, originalRowIndent - 1) : null;
 
     this.emitter.emit('did-suggest-indent', {
       currentRow: row,
